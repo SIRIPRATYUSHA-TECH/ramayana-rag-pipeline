@@ -1,0 +1,1932 @@
+{
+  "pipeline_version": "2.0.0",
+  "generated_at_utc": "2026-06-18T15:09:49.787098+00:00",
+  "python_version": "3.13.1",
+  "platform": "Windows",
+  "source_document": {
+    "filename": "ramayana.pdf",
+    "sha256": "5541a67f4f4e1b2605bf04954c0eb6642dbc5afd6a5b9da6cebffa05801b5bdd",
+    "path": "ramayana.pdf"
+  },
+  "translation": {
+    "model": "deepseek-chat",
+    "temperature": 0.2,
+    "provider": "DeepSeek",
+    "constraint": "DeepSeek used for content generation for all chapters except chapter(s) [43], which required a manual fallback translation after repeated DeepSeek JSON-formatting failures on that content (see README 'Translation Quality' section and each affected chunk's translation_source field below).",
+    "manual_fallback_chapters": [
+      43
+    ]
+  },
+  "output_summary": {
+    "total_chunks": 100,
+    "chunks_by_kanda": {
+      "Preface": 1,
+      "Bala Kanda": 13,
+      "Ayodhya Kanda": 20,
+      "Aranya Kanda": 13,
+      "Kishkindha Kanda": 12,
+      "Sundara Kanda": 15,
+      "Yuddha Kanda": 26
+    },
+    "output_file": "C:\\Users\\yedla\\Downloads\\FINAL1_corrected (1)\\ramayana-rag-pipeline-v2\\data\\output\\chunks.jsonl"
+  },
+  "chunks": [
+    {
+      "chunk_id": "kanda00_preface_front_matter",
+      "source_pdf_pages": [
+        1,
+        8
+      ],
+      "kanda": "Preface",
+      "kanda_index": 0,
+      "chapter_number": 0,
+      "sarga_range": null,
+      "source_telugu_hash": null,
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 1091
+    },
+    {
+      "chunk_id": "kanda01_bala_ch001_sarga001-006",
+      "source_pdf_pages": [
+        8,
+        10
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 1,
+      "sarga_range": [
+        1,
+        6
+      ],
+      "source_telugu_hash": "0e2ff4f07b7b1123",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 511
+    },
+    {
+      "chunk_id": "kanda01_bala_ch002_sarga007-012",
+      "source_pdf_pages": [
+        10,
+        12
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 2,
+      "sarga_range": [
+        7,
+        12
+      ],
+      "source_telugu_hash": "d0e2277233787921",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 435
+    },
+    {
+      "chunk_id": "kanda01_bala_ch003_sarga013-018",
+      "source_pdf_pages": [
+        12,
+        14
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 3,
+      "sarga_range": [
+        13,
+        18
+      ],
+      "source_telugu_hash": "dab9aaa3c818007e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 537
+    },
+    {
+      "chunk_id": "kanda01_bala_ch004_sarga019-024",
+      "source_pdf_pages": [
+        14,
+        16
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 4,
+      "sarga_range": [
+        19,
+        24
+      ],
+      "source_telugu_hash": "70292df1bf64da1d",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 481
+    },
+    {
+      "chunk_id": "kanda01_bala_ch005_sarga025-030",
+      "source_pdf_pages": [
+        16,
+        18
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 5,
+      "sarga_range": [
+        25,
+        30
+      ],
+      "source_telugu_hash": "5284d279c136f471",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 532
+    },
+    {
+      "chunk_id": "kanda01_bala_ch006_sarga031-036",
+      "source_pdf_pages": [
+        18,
+        21
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 6,
+      "sarga_range": [
+        31,
+        36
+      ],
+      "source_telugu_hash": "7c4dd65ab474ae89",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 648
+    },
+    {
+      "chunk_id": "kanda01_bala_ch007_sarga037-042",
+      "source_pdf_pages": [
+        21,
+        23
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 7,
+      "sarga_range": [
+        37,
+        42
+      ],
+      "source_telugu_hash": "6f7dc77d213b8e1b",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 582
+    },
+    {
+      "chunk_id": "kanda01_bala_ch008_sarga043-049",
+      "source_pdf_pages": [
+        23,
+        25
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 8,
+      "sarga_range": [
+        43,
+        49
+      ],
+      "source_telugu_hash": "be9d0f06d693d5da",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 549
+    },
+    {
+      "chunk_id": "kanda01_bala_ch009_sarga050-056",
+      "source_pdf_pages": [
+        25,
+        27
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 9,
+      "sarga_range": [
+        50,
+        56
+      ],
+      "source_telugu_hash": "4dd79e099a9eec38",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 541
+    },
+    {
+      "chunk_id": "kanda01_bala_ch010_sarga057-062",
+      "source_pdf_pages": [
+        27,
+        29
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 10,
+      "sarga_range": [
+        57,
+        62
+      ],
+      "source_telugu_hash": "a34fc7b05199df32",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 549
+    },
+    {
+      "chunk_id": "kanda01_bala_ch011_sarga063-067",
+      "source_pdf_pages": [
+        29,
+        32
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 11,
+      "sarga_range": [
+        63,
+        67
+      ],
+      "source_telugu_hash": "a951976ab730252c",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 639
+    },
+    {
+      "chunk_id": "kanda01_bala_ch012_sarga068-072",
+      "source_pdf_pages": [
+        32,
+        34
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 12,
+      "sarga_range": [
+        68,
+        72
+      ],
+      "source_telugu_hash": "f303d2ba5b905efd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 601
+    },
+    {
+      "chunk_id": "kanda01_bala_ch013_sarga073-077",
+      "source_pdf_pages": [
+        34,
+        37
+      ],
+      "kanda": "Bala Kanda",
+      "kanda_index": 1,
+      "chapter_number": 13,
+      "sarga_range": [
+        73,
+        77
+      ],
+      "source_telugu_hash": "e89b984ec94831dd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 604
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch014_sarga001-006",
+      "source_pdf_pages": [
+        37,
+        39
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 14,
+      "sarga_range": [
+        1,
+        6
+      ],
+      "source_telugu_hash": "4e538e046f802d64",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 541
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch015_sarga007-012",
+      "source_pdf_pages": [
+        39,
+        41
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 15,
+      "sarga_range": [
+        7,
+        12
+      ],
+      "source_telugu_hash": "7d9e1672e2b8d27e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 622
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch016_sarga013-018",
+      "source_pdf_pages": [
+        41,
+        43
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 16,
+      "sarga_range": [
+        13,
+        18
+      ],
+      "source_telugu_hash": "64876aad28f82d01",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 618
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch017_sarga019-024",
+      "source_pdf_pages": [
+        43,
+        46
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 17,
+      "sarga_range": [
+        19,
+        24
+      ],
+      "source_telugu_hash": "9c445e538df4f380",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 674
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch018_sarga025-030",
+      "source_pdf_pages": [
+        46,
+        48
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 18,
+      "sarga_range": [
+        25,
+        30
+      ],
+      "source_telugu_hash": "3f2b226bb4859084",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 717
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch019_sarga031-036",
+      "source_pdf_pages": [
+        48,
+        51
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 19,
+      "sarga_range": [
+        31,
+        36
+      ],
+      "source_telugu_hash": "613abb155d85d6e2",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 702
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch020_sarga037-042",
+      "source_pdf_pages": [
+        51,
+        53
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 20,
+      "sarga_range": [
+        37,
+        42
+      ],
+      "source_telugu_hash": "f56de6d5d56a8d42",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 667
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch021_sarga043-048",
+      "source_pdf_pages": [
+        53,
+        55
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 21,
+      "sarga_range": [
+        43,
+        48
+      ],
+      "source_telugu_hash": "922f8a1d1c7357dd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 638
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch022_sarga049-054",
+      "source_pdf_pages": [
+        55,
+        58
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 22,
+      "sarga_range": [
+        49,
+        54
+      ],
+      "source_telugu_hash": "e1ed7c4353078000",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 675
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch023_sarga055-060",
+      "source_pdf_pages": [
+        58,
+        60
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 23,
+      "sarga_range": [
+        55,
+        60
+      ],
+      "source_telugu_hash": "8d8a248d8a4ab394",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 673
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch024_sarga061-066",
+      "source_pdf_pages": [
+        60,
+        63
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 24,
+      "sarga_range": [
+        61,
+        66
+      ],
+      "source_telugu_hash": "375e52f4ff6d29ea",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 599
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch025_sarga067-072",
+      "source_pdf_pages": [
+        63,
+        65
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 25,
+      "sarga_range": [
+        67,
+        72
+      ],
+      "source_telugu_hash": "cc9acda55d985b22",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 577
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch026_sarga073-078",
+      "source_pdf_pages": [
+        65,
+        68
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 26,
+      "sarga_range": [
+        73,
+        78
+      ],
+      "source_telugu_hash": "21af1f6a8990dc67",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 660
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch027_sarga079-084",
+      "source_pdf_pages": [
+        68,
+        70
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 27,
+      "sarga_range": [
+        79,
+        84
+      ],
+      "source_telugu_hash": "58872b80bb9ac5f7",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 579
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch028_sarga085-090",
+      "source_pdf_pages": [
+        70,
+        73
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 28,
+      "sarga_range": [
+        85,
+        90
+      ],
+      "source_telugu_hash": "b3a4a35e7f404a9a",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 538
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch029_sarga091-096",
+      "source_pdf_pages": [
+        73,
+        75
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 29,
+      "sarga_range": [
+        91,
+        96
+      ],
+      "source_telugu_hash": "c2b138ce59f50318",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 738
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch030_sarga097-102",
+      "source_pdf_pages": [
+        75,
+        78
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 30,
+      "sarga_range": [
+        97,
+        102
+      ],
+      "source_telugu_hash": "db4ea35c82bcd7e9",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 686
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch031_sarga103-108",
+      "source_pdf_pages": [
+        78,
+        80
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 31,
+      "sarga_range": [
+        103,
+        108
+      ],
+      "source_telugu_hash": "26524b5a046f5df0",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 590
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch032_sarga109-114",
+      "source_pdf_pages": [
+        80,
+        83
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 32,
+      "sarga_range": [
+        109,
+        114
+      ],
+      "source_telugu_hash": "331d18f78a964764",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 610
+    },
+    {
+      "chunk_id": "kanda02_ayodhya_ch033_sarga115-119",
+      "source_pdf_pages": [
+        83,
+        86
+      ],
+      "kanda": "Ayodhya Kanda",
+      "kanda_index": 2,
+      "chapter_number": 33,
+      "sarga_range": [
+        115,
+        119
+      ],
+      "source_telugu_hash": "df9534fa2ea40a57",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 675
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch034_sarga001-006",
+      "source_pdf_pages": [
+        86,
+        88
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 34,
+      "sarga_range": [
+        1,
+        6
+      ],
+      "source_telugu_hash": "882d3b7a125d2fbc",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 620
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch035_sarga007-011",
+      "source_pdf_pages": [
+        88,
+        91
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 35,
+      "sarga_range": [
+        7,
+        11
+      ],
+      "source_telugu_hash": "aaa7e713653e57de",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 714
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch036_sarga012-017",
+      "source_pdf_pages": [
+        91,
+        93
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 36,
+      "sarga_range": [
+        12,
+        17
+      ],
+      "source_telugu_hash": "35176af0fd9106a8",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 602
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch037_sarga018-023",
+      "source_pdf_pages": [
+        93,
+        96
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 37,
+      "sarga_range": [
+        18,
+        23
+      ],
+      "source_telugu_hash": "babee155f5049f39",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 548
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch038_sarga024-029",
+      "source_pdf_pages": [
+        96,
+        98
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 38,
+      "sarga_range": [
+        24,
+        29
+      ],
+      "source_telugu_hash": "71c68fcbaf8eb7b6",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 640
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch039_sarga030-035",
+      "source_pdf_pages": [
+        98,
+        101
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 39,
+      "sarga_range": [
+        30,
+        35
+      ],
+      "source_telugu_hash": "7035cd8977863086",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 543
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch040_sarga036-041",
+      "source_pdf_pages": [
+        101,
+        103
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 40,
+      "sarga_range": [
+        36,
+        41
+      ],
+      "source_telugu_hash": "fbff1934d2540bc4",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 597
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch041_sarga042-047",
+      "source_pdf_pages": [
+        103,
+        106
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 41,
+      "sarga_range": [
+        42,
+        47
+      ],
+      "source_telugu_hash": "93764d25440fdb72",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 689
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch042_sarga048-053",
+      "source_pdf_pages": [
+        106,
+        108
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 42,
+      "sarga_range": [
+        48,
+        53
+      ],
+      "source_telugu_hash": "c16486b5fbcf3a8a",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 600
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch043_sarga054-058",
+      "source_pdf_pages": [
+        108,
+        111
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 43,
+      "sarga_range": [
+        54,
+        58
+      ],
+      "source_telugu_hash": "a51915cc79d7a6f1",
+      "translation_source": "manual_fallback",
+      "translation_model": "manual_human_translation",
+      "translation_temperature": null,
+      "word_count": 561
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch044_sarga059-064",
+      "source_pdf_pages": [
+        111,
+        113
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 44,
+      "sarga_range": [
+        59,
+        64
+      ],
+      "source_telugu_hash": "e644b27b8a6a7e0e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 743
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch045_sarga065-070",
+      "source_pdf_pages": [
+        113,
+        116
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 45,
+      "sarga_range": [
+        65,
+        70
+      ],
+      "source_telugu_hash": "eba26e12b792da0a",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 635
+    },
+    {
+      "chunk_id": "kanda03_aranya_ch046_sarga071-075",
+      "source_pdf_pages": [
+        116,
+        119
+      ],
+      "kanda": "Aranya Kanda",
+      "kanda_index": 3,
+      "chapter_number": 46,
+      "sarga_range": [
+        71,
+        75
+      ],
+      "source_telugu_hash": "12141d9c91d62499",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 593
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch047_sarga001-006",
+      "source_pdf_pages": [
+        119,
+        121
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 47,
+      "sarga_range": [
+        1,
+        6
+      ],
+      "source_telugu_hash": "b11562b0ce365d67",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 658
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch048_sarga007-012",
+      "source_pdf_pages": [
+        121,
+        124
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 48,
+      "sarga_range": [
+        7,
+        12
+      ],
+      "source_telugu_hash": "2d071385464828bb",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 588
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch049_sarga013-018",
+      "source_pdf_pages": [
+        124,
+        126
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 49,
+      "sarga_range": [
+        13,
+        18
+      ],
+      "source_telugu_hash": "0a09799ce9dd60c7",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 686
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch050_sarga019-024",
+      "source_pdf_pages": [
+        126,
+        129
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 50,
+      "sarga_range": [
+        19,
+        24
+      ],
+      "source_telugu_hash": "822cba4b32fd3c1e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 675
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch051_sarga025-029",
+      "source_pdf_pages": [
+        129,
+        131
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 51,
+      "sarga_range": [
+        25,
+        29
+      ],
+      "source_telugu_hash": "f4ca000c6996a18e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 627
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch052_sarga030-035",
+      "source_pdf_pages": [
+        131,
+        134
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 52,
+      "sarga_range": [
+        30,
+        35
+      ],
+      "source_telugu_hash": "e0e5dbca1a97e1fd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 632
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch053_sarga036-041",
+      "source_pdf_pages": [
+        134,
+        136
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 53,
+      "sarga_range": [
+        36,
+        41
+      ],
+      "source_telugu_hash": "4955d21684623952",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 583
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch054_sarga042-047",
+      "source_pdf_pages": [
+        136,
+        139
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 54,
+      "sarga_range": [
+        42,
+        47
+      ],
+      "source_telugu_hash": "44ba6967d5ad3640",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 662
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch055_sarga048-053",
+      "source_pdf_pages": [
+        139,
+        141
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 55,
+      "sarga_range": [
+        48,
+        53
+      ],
+      "source_telugu_hash": "e440dc6da687cf37",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 597
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch056_sarga053-057",
+      "source_pdf_pages": [
+        141,
+        144
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 56,
+      "sarga_range": [
+        53,
+        57
+      ],
+      "source_telugu_hash": "7819a93c3ea6f3d0",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 704
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch057_sarga058-062",
+      "source_pdf_pages": [
+        144,
+        146
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 57,
+      "sarga_range": [
+        58,
+        62
+      ],
+      "source_telugu_hash": "01ae716e813a2b74",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 639
+    },
+    {
+      "chunk_id": "kanda04_kishkindha_ch058_sarga063-067",
+      "source_pdf_pages": [
+        146,
+        149
+      ],
+      "kanda": "Kishkindha Kanda",
+      "kanda_index": 4,
+      "chapter_number": 58,
+      "sarga_range": [
+        63,
+        67
+      ],
+      "source_telugu_hash": "7c650c9c713e8a38",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 617
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch059_sarga001-005",
+      "source_pdf_pages": [
+        149,
+        151
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 59,
+      "sarga_range": [
+        1,
+        5
+      ],
+      "source_telugu_hash": "041fdb20107eaa39",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 678
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch060_sarga006-011",
+      "source_pdf_pages": [
+        151,
+        154
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 60,
+      "sarga_range": [
+        6,
+        11
+      ],
+      "source_telugu_hash": "975e3ab454b5369b",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 563
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch061_sarga012-016",
+      "source_pdf_pages": [
+        154,
+        156
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 61,
+      "sarga_range": [
+        12,
+        16
+      ],
+      "source_telugu_hash": "e8de3fee67091368",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 599
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch062_sarga017-021",
+      "source_pdf_pages": [
+        156,
+        159
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 62,
+      "sarga_range": [
+        17,
+        21
+      ],
+      "source_telugu_hash": "62500fd341d22a2e",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 680
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch063_sarga022-026",
+      "source_pdf_pages": [
+        159,
+        161
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 63,
+      "sarga_range": [
+        22,
+        26
+      ],
+      "source_telugu_hash": "d1632cdf871bafd0",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 648
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch064_sarga027-031",
+      "source_pdf_pages": [
+        161,
+        164
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 64,
+      "sarga_range": [
+        27,
+        31
+      ],
+      "source_telugu_hash": "cc4fb01bb6ba8bcd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 703
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch065_sarga032-036",
+      "source_pdf_pages": [
+        164,
+        167
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 65,
+      "sarga_range": [
+        32,
+        36
+      ],
+      "source_telugu_hash": "478cd1a729aff0df",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 729
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch066_sarga037-040",
+      "source_pdf_pages": [
+        167,
+        170
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 66,
+      "sarga_range": [
+        37,
+        40
+      ],
+      "source_telugu_hash": "4dd2678f112a3f8c",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 634
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch067_sarga041-044",
+      "source_pdf_pages": [
+        170,
+        172
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 67,
+      "sarga_range": [
+        41,
+        44
+      ],
+      "source_telugu_hash": "6476a7d4556ebe9d",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 455
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch068_sarga045-048",
+      "source_pdf_pages": [
+        172,
+        174
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 68,
+      "sarga_range": [
+        45,
+        48
+      ],
+      "source_telugu_hash": "efe8a638bdec993f",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 585
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch069_sarga049-052",
+      "source_pdf_pages": [
+        174,
+        177
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 69,
+      "sarga_range": [
+        49,
+        52
+      ],
+      "source_telugu_hash": "f683ca85f879da82",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 611
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch070_sarga053-056",
+      "source_pdf_pages": [
+        177,
+        179
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 70,
+      "sarga_range": [
+        53,
+        56
+      ],
+      "source_telugu_hash": "beebce2cb825daa9",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 611
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch071_sarga057-060",
+      "source_pdf_pages": [
+        179,
+        182
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 71,
+      "sarga_range": [
+        57,
+        60
+      ],
+      "source_telugu_hash": "ea7175897c368fe8",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 560
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch072_sarga061-064",
+      "source_pdf_pages": [
+        182,
+        184
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 72,
+      "sarga_range": [
+        61,
+        64
+      ],
+      "source_telugu_hash": "1efbafc6d3f872b9",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 582
+    },
+    {
+      "chunk_id": "kanda05_sundara_ch073_sarga065-068",
+      "source_pdf_pages": [
+        184,
+        187
+      ],
+      "kanda": "Sundara Kanda",
+      "kanda_index": 5,
+      "chapter_number": 73,
+      "sarga_range": [
+        65,
+        68
+      ],
+      "source_telugu_hash": "5f547322826b4370",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 675
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch074_sarga001-004",
+      "source_pdf_pages": [
+        187,
+        189
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 74,
+      "sarga_range": [
+        1,
+        4
+      ],
+      "source_telugu_hash": "c5a4245f76f137bd",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 606
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch075_sarga005-008",
+      "source_pdf_pages": [
+        189,
+        192
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 75,
+      "sarga_range": [
+        5,
+        8
+      ],
+      "source_telugu_hash": "48e519ad944e72e7",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 577
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch076_sarga009-012",
+      "source_pdf_pages": [
+        192,
+        194
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 76,
+      "sarga_range": [
+        9,
+        12
+      ],
+      "source_telugu_hash": "e201ba055348de5f",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 651
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch077_sarga013-016",
+      "source_pdf_pages": [
+        194,
+        196
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 77,
+      "sarga_range": [
+        13,
+        16
+      ],
+      "source_telugu_hash": "916006b1ce5644b3",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 511
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch078_sarga017-020",
+      "source_pdf_pages": [
+        196,
+        199
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 78,
+      "sarga_range": [
+        17,
+        20
+      ],
+      "source_telugu_hash": "174baaab2b9aacb0",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 539
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch079_sarga021-024",
+      "source_pdf_pages": [
+        199,
+        201
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 79,
+      "sarga_range": [
+        21,
+        24
+      ],
+      "source_telugu_hash": "0f64a01344401bee",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 488
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch080_sarga025-029",
+      "source_pdf_pages": [
+        201,
+        203
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 80,
+      "sarga_range": [
+        25,
+        29
+      ],
+      "source_telugu_hash": "600e575319cc1f8f",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 540
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch081_sarga030-034",
+      "source_pdf_pages": [
+        203,
+        205
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 81,
+      "sarga_range": [
+        30,
+        34
+      ],
+      "source_telugu_hash": "1fd8501ac0e0f6c1",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 639
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch082_sarga035-039",
+      "source_pdf_pages": [
+        205,
+        207
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 82,
+      "sarga_range": [
+        35,
+        39
+      ],
+      "source_telugu_hash": "2cec965342da8ee5",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 500
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch083_sarga040-044",
+      "source_pdf_pages": [
+        207,
+        209
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 83,
+      "sarga_range": [
+        40,
+        44
+      ],
+      "source_telugu_hash": "38970b9e42c0ccbe",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 579
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch084_sarga045-049",
+      "source_pdf_pages": [
+        209,
+        212
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 84,
+      "sarga_range": [
+        45,
+        49
+      ],
+      "source_telugu_hash": "671a78138e8eaebe",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 603
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch085_sarga050-054",
+      "source_pdf_pages": [
+        212,
+        214
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 85,
+      "sarga_range": [
+        50,
+        54
+      ],
+      "source_telugu_hash": "4d569cabed33c249",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 566
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch086_sarga055-059",
+      "source_pdf_pages": [
+        214,
+        217
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 86,
+      "sarga_range": [
+        55,
+        59
+      ],
+      "source_telugu_hash": "7107df85bbed8d8c",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 609
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch087_sarga060-064",
+      "source_pdf_pages": [
+        217,
+        219
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 87,
+      "sarga_range": [
+        60,
+        64
+      ],
+      "source_telugu_hash": "0e74c6a7005a0ebe",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 642
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch088_sarga065-070",
+      "source_pdf_pages": [
+        219,
+        222
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 88,
+      "sarga_range": [
+        65,
+        70
+      ],
+      "source_telugu_hash": "5a40d5eb8024f1c9",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 595
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch089_sarga071-075",
+      "source_pdf_pages": [
+        222,
+        224
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 89,
+      "sarga_range": [
+        71,
+        75
+      ],
+      "source_telugu_hash": "1d8d01494e31483b",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 542
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch090_sarga076-081",
+      "source_pdf_pages": [
+        224,
+        226
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 90,
+      "sarga_range": [
+        76,
+        81
+      ],
+      "source_telugu_hash": "c5564fa17d9ca438",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 553
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch091_sarga082-087",
+      "source_pdf_pages": [
+        226,
+        229
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 91,
+      "sarga_range": [
+        82,
+        87
+      ],
+      "source_telugu_hash": "68c0e026be9332aa",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 589
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch092_sarga088-093",
+      "source_pdf_pages": [
+        229,
+        231
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 92,
+      "sarga_range": [
+        88,
+        93
+      ],
+      "source_telugu_hash": "c2023c968a120964",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 575
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch093_sarga094-099",
+      "source_pdf_pages": [
+        231,
+        234
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 93,
+      "sarga_range": [
+        94,
+        99
+      ],
+      "source_telugu_hash": "57703468e50589b4",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 610
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch094_sarga100-106",
+      "source_pdf_pages": [
+        234,
+        236
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 94,
+      "sarga_range": [
+        100,
+        106
+      ],
+      "source_telugu_hash": "6fc2b92d24579501",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 591
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch095_sarga107-111",
+      "source_pdf_pages": [
+        236,
+        239
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 95,
+      "sarga_range": [
+        107,
+        111
+      ],
+      "source_telugu_hash": "5bb6913426bc36a7",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 554
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch096_sarga112-116",
+      "source_pdf_pages": [
+        239,
+        241
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 96,
+      "sarga_range": [
+        112,
+        116
+      ],
+      "source_telugu_hash": "c7cdb466d99e1b5a",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 584
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch097_sarga117-121",
+      "source_pdf_pages": [
+        241,
+        243
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 97,
+      "sarga_range": [
+        117,
+        121
+      ],
+      "source_telugu_hash": "1addc2e1db88917b",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 606
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch098_sarga122-126",
+      "source_pdf_pages": [
+        243,
+        246
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 98,
+      "sarga_range": [
+        122,
+        126
+      ],
+      "source_telugu_hash": "b552f2f4de1c16a3",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 442
+    },
+    {
+      "chunk_id": "kanda06_yuddha_ch099_sarga127-131",
+      "source_pdf_pages": [
+        246,
+        249
+      ],
+      "kanda": "Yuddha Kanda",
+      "kanda_index": 6,
+      "chapter_number": 99,
+      "sarga_range": [
+        127,
+        131
+      ],
+      "source_telugu_hash": "168d9d7caacc16be",
+      "translation_source": "deepseek",
+      "translation_model": "deepseek-chat",
+      "translation_temperature": 0.2,
+      "word_count": 620
+    }
+  ]
+}

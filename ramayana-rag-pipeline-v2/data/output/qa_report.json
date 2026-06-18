@@ -1,0 +1,999 @@
+{
+  "total_chapters": 99,
+  "passed": 99,
+  "failed": 0,
+  "pass_rate_pct": 100.0,
+  "chapters_needing_review": [],
+  "all_results": [
+    {
+      "order": 1,
+      "kanda": "Bala Kanda",
+      "title": "Creation, Valmiki's Inspiration, and Ayodhya's Glory",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 501,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 2,
+      "kanda": "Bala Kanda",
+      "title": "Dasharatha's Preparations for the Putrakameshti Yajna",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 425,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 3,
+      "kanda": "Bala Kanda",
+      "title": "Chapter 3: The Ashwamedha Yajna and the Birth of Rama",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 523,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 4,
+      "kanda": "Bala Kanda",
+      "title": "Chapter 4: Vishvamitra's Request and the Journey Begins",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 469,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 5,
+      "kanda": "Bala Kanda",
+      "title": "Tataka's Curse, Her Slaying, and the Siddhashrama Yajna",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 520,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 6,
+      "kanda": "Bala Kanda",
+      "title": "Journey to Mithila and the Lineage of Vishvamitra",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 636,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 7,
+      "kanda": "Bala Kanda",
+      "title": "Sagara's Yajna and the Descent of the Ganga",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 570,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 8,
+      "kanda": "Bala Kanda",
+      "title": "Chapter 8: Ganga's Descent, Vishala City, and Ahalya's Liberation",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 536,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 9,
+      "kanda": "Bala Kanda",
+      "title": "Chapter 9: Vishvamitra's History and the Story of Shabala",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 528,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 10,
+      "kanda": "Bala Kanda",
+      "title": "Vishvamitra's Feats: Trishanku and Shunashepa",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 540,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 11,
+      "kanda": "Bala Kanda",
+      "title": "Vishvamitra's Penance and the Breaking of Shiva's Bow",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 627,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 12,
+      "kanda": "Bala Kanda",
+      "title": "The Marriage Arrangements of Rama and His Brothers",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 589,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 13,
+      "kanda": "Bala Kanda",
+      "title": "The Marriage Ceremonies and Parashurama's Challenge",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 594,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 14,
+      "kanda": "Ayodhya Kanda",
+      "title": "Ayodhya Kanda Chapters 1-6: Preparations for Rama's Coronation",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 529,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 15,
+      "kanda": "Ayodhya Kanda",
+      "title": "Kaikeyi's Boons and Rama's Exile",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 613,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 16,
+      "kanda": "Ayodhya Kanda",
+      "title": "Ayodhya Kanda: Sargas 13-18 - Chapter 16",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 607,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 17,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama's Farewell and Lakshmana's Anger",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 665,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 18,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama's Persuasion and Sita's Determination for Exile",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 706,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 19,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama's Departure and Kaikeyi's Cruelty",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 693,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 20,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama's Departure and Dasharatha's Lament",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 658,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 21,
+      "kanda": "Ayodhya Kanda",
+      "title": "Ayodhya Kanda Chapters 43-48: Citizens' Grief and Rama's Departure",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 625,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 22,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama Crosses the Ganga and Meets Bharadvaja",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 664,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 23,
+      "kanda": "Ayodhya Kanda",
+      "title": "Journey to Chitrakuta and Rama's Message",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 663,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 24,
+      "kanda": "Ayodhya Kanda",
+      "title": "Ayodhya Kanda Chapter 24: Dasharatha's Death and Lamentation",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 587,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 25,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Return to Ayodhya and His Father's Death",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 565,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 26,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Grief and Dasharatha's Funeral Rites",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 650,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 27,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Journey to the Ganga and Guha's Hospitality",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 567,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 28,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Journey to Sage Bharadvaja's Hermitage",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 528,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 29,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Journey to Chitrakuta and Rama's Forest Life",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 726,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 30,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Arrival and Rama's Grief for Dasharatha",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 675,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 31,
+      "kanda": "Ayodhya Kanda",
+      "title": "Rama's Discourse to Bharata and Jabali's Skepticism",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 579,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 32,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Return to Ayodhya with Rama's Sandals",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 599,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 33,
+      "kanda": "Ayodhya Kanda",
+      "title": "Bharata's Grief and Rama's Journey to Atri's Ashram",
+      "qa_count_detected": 6,
+      "expected_qa_count": 5,
+      "length_words": 663,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 34,
+      "kanda": "Aranya Kanda",
+      "title": "Aranya Kanda Chapters 1-6: Entering the Dandaka Forest",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 608,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 35,
+      "kanda": "Aranya Kanda",
+      "title": "Sutikshna's Advice and Agastya's Legend",
+      "qa_count_detected": 9,
+      "expected_qa_count": 5,
+      "length_words": 705,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 36,
+      "kanda": "Aranya Kanda",
+      "title": "Rama's Stay at Agastya's Hermitage and Panchavati",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 591,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 37,
+      "kanda": "Aranya Kanda",
+      "title": "Shurpanakha's Mutilation and Khara's Wrath",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 539,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 38,
+      "kanda": "Aranya Kanda",
+      "title": "Aranya Kanda: The Battle with Khara",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 630,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 39,
+      "kanda": "Aranya Kanda",
+      "title": "Rama Slays Khara and Fourteen Thousand Rakshasas",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 532,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 40,
+      "kanda": "Aranya Kanda",
+      "title": "Ravana's Deception Plan and Maricha's Warnings",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 587,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 41,
+      "kanda": "Aranya Kanda",
+      "title": "Maricha's Deception and Ravana's Arrival at the Hermitage",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 677,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 42,
+      "kanda": "Aranya Kanda",
+      "title": "Ravana's Abduction of Sita and Jatayu's Intervention",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 589,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 43,
+      "kanda": "Aranya Kanda",
+      "title": "Sita's Abduction Reaches Lanka, and Rama's Return to an Empty Hermitage",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 546,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 44,
+      "kanda": "Aranya Kanda",
+      "title": "Rama's Grief and Search for Sita in the Forest",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 730,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 45,
+      "kanda": "Aranya Kanda",
+      "title": "Aranya Kanda Chapters 65-70: Jatayu's Death and Kabandha's Encounter",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 622,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 46,
+      "kanda": "Aranya Kanda",
+      "title": "Kabandha's Tale and Shabari's Blessing",
+      "qa_count_detected": 6,
+      "expected_qa_count": 5,
+      "length_words": 584,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 47,
+      "kanda": "Kishkindha Kanda",
+      "title": "Rama and Lakshmana Meet Sugriva and Hanuman",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 647,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 48,
+      "kanda": "Kishkindha Kanda",
+      "title": "Sugriva's Account of Vali and the First Battle",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 576,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 49,
+      "kanda": "Kishkindha Kanda",
+      "title": "Vali's Death and Rama's Justification",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 677,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 50,
+      "kanda": "Kishkindha Kanda",
+      "title": "Vali's Death and Rama's Consolation",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 666,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 51,
+      "kanda": "Kishkindha Kanda",
+      "title": "Kishkindha Kanda Chapters 25-29: Mourning and Coronation",
+      "qa_count_detected": 10,
+      "expected_qa_count": 5,
+      "length_words": 616,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 52,
+      "kanda": "Kishkindha Kanda",
+      "title": "Lakshmana's Anger and Tara's Pacification",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 623,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 53,
+      "kanda": "Kishkindha Kanda",
+      "title": "Sugriva's Preparations for Sita's Search",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 574,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 54,
+      "kanda": "Kishkindha Kanda",
+      "title": "Sugriva's Directions for Sita's Search and His Explanation",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 650,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 55,
+      "kanda": "Kishkindha Kanda",
+      "title": "The Vanaras' Search in the Rikshabila Cave and Meeting with Svayamprabha",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 582,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 56,
+      "kanda": "Kishkindha Kanda",
+      "title": "Angada's Despair and Sampati's Inquiry",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 695,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 57,
+      "kanda": "Kishkindha Kanda",
+      "title": "Sampati's Tale and Nishakara's Prophecy",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 630,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 58,
+      "kanda": "Kishkindha Kanda",
+      "title": "Sampati's Wings and Hanuman's Leap",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 608,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 59,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Journey to Lanka and Entry into the City",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 665,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 60,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman Searches Ravana's Palace in Sundara Kanda",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 552,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 61,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Search and Discovery of Sita in Ashoka Grove",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 586,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 62,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman Witnesses Ravana's Temptation of Sita",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 670,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 63,
+      "kanda": "Sundara Kanda",
+      "title": "Ravana's Ultimatum and Sita's Lament in Ashoka Grove",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 636,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 64,
+      "kanda": "Sundara Kanda",
+      "title": "Trijata's Dream and Hanuman's Consolation of Sita",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 692,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 65,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman Reassures Sita in the Ashoka Grove",
+      "qa_count_detected": 12,
+      "expected_qa_count": 5,
+      "length_words": 718,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 66,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Meeting with Sita: The Chudamani and Message",
+      "qa_count_detected": 6,
+      "expected_qa_count": 5,
+      "length_words": 622,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 67,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Destruction of Ashoka Grove and Chaitya Palace",
+      "qa_count_detected": 12,
+      "expected_qa_count": 5,
+      "length_words": 443,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 68,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Battle with Aksha Kumara and Indrajit",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 574,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 69,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman Before Ravana in the Assembly",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 601,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 70,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Tail Set Ablaze and Lanka Burning",
+      "qa_count_detected": 7,
+      "expected_qa_count": 5,
+      "length_words": 600,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 71,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman's Return and Report to the Vanaras",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 549,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 72,
+      "kanda": "Sundara Kanda",
+      "title": "The Madhuvana Episode and Hanuman's Return",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 572,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 73,
+      "kanda": "Sundara Kanda",
+      "title": "Hanuman Delivers Sita's Message and Chudamani to Rama",
+      "qa_count_detected": 9,
+      "expected_qa_count": 5,
+      "length_words": 663,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 74,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama's Joy and Preparations for War",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 596,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 75,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama's Grief and Ravana's Counsel",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 568,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 76,
+      "kanda": "Yuddha Kanda",
+      "title": "Ravana's Council and Kumbhakarna's Vow",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 642,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 77,
+      "kanda": "Yuddha Kanda",
+      "title": "Ravana's Curse and Vibhishana's Departure",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 502,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 78,
+      "kanda": "Yuddha Kanda",
+      "title": "Vibhishana's Surrender and Shuka's Message",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 530,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 79,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama's Strategy and the Bridge to Lanka",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 477,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 80,
+      "kanda": "Yuddha Kanda",
+      "title": "Ravana Sends Spies and Views the Vanara Army",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 528,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 81,
+      "kanda": "Yuddha Kanda",
+      "title": "Ravana's Spies and Sarama's Consolation to Sita",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 628,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 82,
+      "kanda": "Yuddha Kanda",
+      "title": "Ravana's Council and the Siege of Lanka Begins",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 488,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 83,
+      "kanda": "Yuddha Kanda",
+      "title": "The Battle of Vanaras and Rakshasas: Night Warfare",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 567,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 84,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama and Lakshmana Bound by Nagastra",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 593,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 85,
+      "kanda": "Yuddha Kanda",
+      "title": "The Liberation from Nagapasha and the Fall of Vajradamshtra",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 553,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 86,
+      "kanda": "Yuddha Kanda",
+      "title": "The Fall of Prahasta and the First Rama-Ravana Battle",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 596,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 87,
+      "kanda": "Yuddha Kanda",
+      "title": "Kumbhakarna's Awakening and Mahodara's Deception",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 633,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 88,
+      "kanda": "Yuddha Kanda",
+      "title": "Kumbhakarna's Death and Ravana's Lament",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 586,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 89,
+      "kanda": "Yuddha Kanda",
+      "title": "Indrajit's Brahmastra and Hanuman's Herbal Mountain",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 532,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 90,
+      "kanda": "Yuddha Kanda",
+      "title": "Yuddha Kanda Chapter 90: The Fall of Kumbha, Nikumbha, and Makaraksha",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 538,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 91,
+      "kanda": "Yuddha Kanda",
+      "title": "Indrajit's Illusion and Lakshmana's Mission",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 580,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 92,
+      "kanda": "Yuddha Kanda",
+      "title": "Lakshmana Slays Indrajit: The Ninety-Second Chapter",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 565,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 93,
+      "kanda": "Yuddha Kanda",
+      "title": "The Fall of Virupaksha, Mahodara and Mahaparshva",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 599,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 94,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama-Ravana Battle: Divine Intervention and Lakshmana's Revival",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 580,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 95,
+      "kanda": "Yuddha Kanda",
+      "title": "The Slaying of Ravana and the Aditya Hridaya Mantra",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 541,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 96,
+      "kanda": "Yuddha Kanda",
+      "title": "Vibhishana's Coronation and Mandodari's Lament",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 575,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 97,
+      "kanda": "Yuddha Kanda",
+      "title": "Sita's Agni Pariksha and Divine Revelation",
+      "qa_count_detected": 8,
+      "expected_qa_count": 5,
+      "length_words": 596,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 98,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama's Departure from Lanka and Journey to Ayodhya",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 430,
+      "flags": [],
+      "passed": true
+    },
+    {
+      "order": 99,
+      "kanda": "Yuddha Kanda",
+      "title": "Rama's Return to Ayodhya and Coronation",
+      "qa_count_detected": 5,
+      "expected_qa_count": 5,
+      "length_words": 610,
+      "flags": [],
+      "passed": true
+    }
+  ]
+}

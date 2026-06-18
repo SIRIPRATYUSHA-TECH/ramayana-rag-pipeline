@@ -1,0 +1,28 @@
+# Secrets - never commit these
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS junk
+.DS_Store
+Thumbbs.db
+
+# Generated pipeline data (regenerable — keep the repo lean)
+# Comment these lines out if you want to commit the output chunks.
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+
+# Keep final output tracked by default (it IS the deliverable)
+# Uncomment below to exclude output too (e.g., for a very large run):
+# data/output/*
+# !data/output/.gitkeep
